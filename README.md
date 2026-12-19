@@ -1,2 +1,2 @@
 # Splitt
-Easy Splips
+Easy Splits
